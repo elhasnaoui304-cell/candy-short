@@ -1,10 +1,11 @@
+
 {
   "name": "candy-bar-that-cooked",
   "version": "1.0.0",
   "scripts": {
-    "audio": "node scripts/make-audio.mjs",
-    "dev": "remotion studio src/index.ts",
-    "render": "remotion render src/index.ts CandyShort out/candy-short.mp4"
+    "audio": "node make-audio.mjs",
+    "dev": "remotion studio index.ts",
+    "render": "remotion render index.ts CandyShort out/candy-short.mp4"
   },
   "dependencies": {
     "@react-three/fiber": "8.17.10",
