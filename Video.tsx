@@ -113,7 +113,7 @@ export const Video = () => {
         </div>
       </AbsoluteFill>
       <Audio src={staticFile('music.wav')} volume={0.35} />
-      <Audio src={staticFile('narration.mp3')} />
+     
       {BEATS.filter((b) => b.sfx).map((b) => (
         <Sequence key={b.t} from={Math.round((b.t + 0.3) * FPS)}><Audio src={staticFile(`sfx-${b.sfx}.wav`)} /></Sequence>))}
     </AbsoluteFill>
